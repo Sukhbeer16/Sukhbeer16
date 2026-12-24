@@ -87,7 +87,7 @@ I'm continuously learning, building projects, and strengthening my problem-solvi
 
 - **Email:** [sukhbeerkaur605@gmail.com](mailto:sukhbeerkaur605@gmail.com)
 - **GitHub:** [github.com/Sukhbeer16](https://github.com/Sukhbeer16)
-- **LinkedIn:** [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sukhbeer-kaur/)
+- **LinkedIn:** [linkedin.com/in/sukhbeer-kaur](https://www.linkedin.com/in/sukhbeer-kaur/)
 
 ---
 
